@@ -1,44 +1,233 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>first public website</title>
-    <link rel="stylesheet" href="main.css" />
-</head>
-<body>
-    <h1>Welcome!</h1>
-    <p>This is <b>Phvc</b>, a simple static site generator.</p>
-    <p>It is my <big>first project.</big></p>
-    <hr>
-    <p>If you want to come to Google, press this: <a href="https://www.google.com/?hl=en" target="_blank">Google</a></p>
-    <p>And if you want to come to Discord, press this: <a href="https://discord.com" target="_blank">Discord</a></p>
-    <hr>
-    <h2>Next, we come to talk about the person who talked and taught us about HTML and his students.</h2>
-    <table border="1">
-        <tr bgcolor="grey">
-            <th>Number</th>
-            <th>Name</th>
-            <th>Job/Work</th>
-        </tr>
-        
-        <tr bgcolor"lightgray">
-            <td>01</td>
-            <td>Ganesh</td>
-            <td>Software Engineer</td>
-        </tr>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <meta name="description" content="Personal portfolio and showcase." />
 
-        <tr bgcolor"lightgray">
-            <td>02</td>
-            <td>Twaii(Username)</td>
-            <td>Student</td>
-        </tr>
-        <tr bgcolor"lightgray">
-            <td>03</td>
-            <td>Phvc</td>
-            <td>Student</td>
-        </tr>
-    </table>
-    
-</body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+        });
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      });
+    </script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Itz_Sparven25</a>
+      <ul class="nav-links">
+        <li>
+          <a href="personal.html" data-en="Personal" data-vi="Cá Nhân"
+            >Personal</a
+          >
+        </li>
+        <li>
+          <a href="achievements.html" data-en="Achievements" data-vi="Thành Tựu"
+            >Achievements</a
+          >
+        </li>
+        <li>
+          <a href="games.html" data-en="Games" data-vi="Trò Chơi">Games</a>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-btn" class="btn-nav-icon" title="Toggle Theme">
+          🌙
+        </button>
+        <button id="lang-btn" class="btn-nav-icon">VN</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <h1
+        data-en="Welcome to my Portfolio"
+        data-vi="Chào mừng đến với Portfolio của tôi"
+      >
+        Welcome to my Portfolio
+      </h1>
+      <p
+        class="subtitle"
+        data-en="Hi, I'm Itz_Sparven. Just a developer learning C++, building cool web projects, and sharing my journey."
+        data-vi="Chào nhá, tôi là Itz_Sparven. Là một lập trình viên đang học C++, xây dựng các dự án web thú vị và chia sẻ hành trình của mình."
+      >
+        Hi, I'm Itz_Sparven. Just a developer learning C++, building cool web
+        projects, and sharing my journey.
+      </p>
+      <div class="hero-buttons">
+        <a
+          href="personal.html"
+          class="btn btn-primary"
+          data-en="View My Portfolio"
+          data-vi="Xem Portfolio Của Tôi"
+          >View My Portfolio</a
+        >
+        <a
+          href="achievements.html"
+          class="btn btn-secondary"
+          data-en="Learn More"
+          data-vi="Tìm Hiểu Thêm"
+          >Learn More</a
+        >
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Quick Stats"
+          data-vi="Thống Kê Nhanh"
+        >
+          Quick Stats
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="🚀 Status" data-vi="🚀 Trạng Thái">🚀 Status</h3>
+            <p
+              data-en="Active student balancing school coursework with self-taught coding and skills."
+              data-vi="Học sinh năng động cân bằng giữa việc học trên lớp với việc tự học lập trình và kỹ năng."
+            >
+              Active student balancing school coursework with self-taught coding
+              and skills.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-en="📖 Learning Focus" data-vi="📖 Trọng Tâm Học Tập">
+              📖 Learning Focus
+            </h3>
+            <p
+              data-en="Currently studying C++ programming while preparing for the IELTS exam."
+              data-vi="Hiện đang học lập trình C++ đồng thời chuẩn bị cho kỳ thi IELTS."
+            >
+              Currently studying C++ programming while preparing for the IELTS
+              exam.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-en="🎯 Current Goals" data-vi="🎯 Mục Tiêu Hiện Tại">
+              🎯 Current Goals
+            </h3>
+            <p
+              data-en="Studying school a semester ahead, sharpening C++, and aiming for Band 7.5+ in IELTS."
+              data-vi="Học trước chương trình một học kỳ, nâng cao C++ và hướng tới Band 7.5+ IELTS."
+            >
+              Studying school a semester ahead, sharpening C++, and aiming for
+              Band 7.5+ in IELTS.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title" data-en="Connections" data-vi="Kết Nối">
+          Connections
+        </h2>
+        <div class="skills-wrapper">
+          <a
+            href="https://discord.com/users/hvphvc25"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="skill-pill"
+            >Discord</a
+          >
+          <a
+            href="https://www.chess.com/member/itz_sparven25"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="skill-pill"
+            >Chess.com</a
+          >
+          <a
+            href="https://www.facebook.com/profile.php?id=61592145283598"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="skill-pill"
+            >Facebook</a
+          >
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2
+          class="section-title"
+          data-en="Tech & Tools"
+          data-vi="Công Nghệ & Công Cụ"
+        >
+          Tech & Tools
+        </h2>
+        <div class="skills-wrapper">
+          <span class="skill-pill">HTML</span>
+          <span class="skill-pill">CSS</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">VS Code</span>
+          <span class="skill-pill">Antigravity</span>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const langBtn = document.getElementById("lang-btn");
+      let currentLang = localStorage.getItem("preferred_lang") || "en";
+
+      function updateLanguage(lang) {
+        if (!langBtn) return;
+        langBtn.textContent = lang === "en" ? "VN" : "EN";
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+      }
+
+      updateLanguage(currentLang);
+
+      if (langBtn) {
+        langBtn.addEventListener("click", () => {
+          currentLang = currentLang === "en" ? "vi" : "en";
+          localStorage.setItem("preferred_lang", currentLang);
+          updateLanguage(currentLang);
+        });
+      }
+
+      const themeBtn = document.getElementById("theme-btn");
+      let currentTheme = localStorage.getItem("preferred_theme") || "dark";
+
+      function updateTheme(theme) {
+        if (theme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+          if (themeBtn) themeBtn.textContent = "☀️";
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+          if (themeBtn) themeBtn.textContent = "🌙";
+        }
+      }
+
+      updateTheme(currentTheme);
+
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          currentTheme = currentTheme === "dark" ? "light" : "dark";
+          localStorage.setItem("preferred_theme", currentTheme);
+          updateTheme(currentTheme);
+        });
+      }
+    </script>
+  </body>
 </html>
