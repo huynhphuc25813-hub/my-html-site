@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games - Itz_Sparven25</title>
+    <meta
+      name="description"
+      content="Gaming profile, favorite games, and stats."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+        });
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      });
+    </script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Itz_Sparven25</a>
+      <ul class="nav-links">
+        <li>
+          <a href="personal.html" data-en="Personal" data-vi="Cá Nhân"
+            >Personal</a
+          >
+        </li>
+        <li>
+          <a href="achievements.html" data-en="Achievements" data-vi="Thành Tựu"
+            >Achievements</a
+          >
+        </li>
+        <li>
+          <a href="games.html" class="active" data-en="Games" data-vi="Trò Chơi"
+            >Games</a
+          >
+        </li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-btn" class="btn-nav-icon" title="Toggle Theme">
+          🌙
+        </button>
+        <button id="lang-btn" class="btn-nav-icon">VN</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <h1 data-en="Games & Hobbies" data-vi="Trò Chơi & Sở Thích">
+        Games & Hobbies
+      </h1>
+      <p
+        class="subtitle"
+        data-en="What I play in my free time and competitive strategy."
+        data-vi="Những trò chơi tôi giải trí lúc rảnh rỗi và chiến thuật cạnh tranh."
+      >
+        What I play in my free time and competitive strategy.
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Main Titles"
+          data-vi="Các Tựa Game Chính"
+        >
+          Main Titles
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="♟️ Chess" data-vi="♟️ Cờ Vua">♟️ Chess</h3>
+            <p
+              data-en="Playing strategic online matches to sharpen tactical calculation and critical thinking."
+              data-vi="Chơi các ván cờ chiến thuật để rèn luyện khả năng tính toán và tư duy phản biện."
+            >
+              Playing strategic online matches to sharpen tactical calculation
+              and critical thinking.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="⛏️ Minecraft" data-vi="⛏️ Minecraft">⛏️ Minecraft</h3>
+            <p
+              data-en="Building, surviving, exploring world mechanics, and experimenting with redstone in my free time."
+              data-vi="Xây dựng, sinh tồn, khám phá thế giới và thử nghiệm redstone trong thời gian rảnh."
+            >
+              Building, surviving, exploring world mechanics, and experimenting
+              with redstone in my free time.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Gaming Style & Preferences"
+          data-vi="Phong Cách & Sở Thích Chơi Game"
+        >
+          Gaming Style & Preferences
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="🧠 Tactical Mindset" data-vi="🧠 Tư Duy Chiến Thuật">
+              🧠 Tactical Mindset
+            </h3>
+            <p
+              data-en="I love games that reward strategic planning, quick decision-making, and pattern recognition over pure luck (Because I'm quite unlucky)."
+              data-vi="Tôi yêu thích các tựa game đề cao lập kế hoạch chiến thuật, đưa ra quyết định nhanh chóng và tư duy logic hơn là may mắn (Vì tôi khá xui xẻo)."
+            >
+              I love games that reward strategic planning, quick
+              decision-making, and pattern recognition over pure luck (Because
+              I'm quite unlucky).
+            </p>
+          </div>
+
+          <div class="card">
+            <h3
+              data-en="🎧 Unwinding & Relaxation"
+              data-vi="🎧 Thư Giãn & Nạp Năng Lượng"
+            >
+              🎧 Unwinding & Relaxation
+            </h3>
+            <p
+              data-en="Using casual gaming sessions as a fun, stress-free way to unwind and recharge after long hours of schoolwork and coding."
+              data-vi="Dùng những giờ chơi game nhẹ nhàng như một cách thư giãn và nạp lại năng lượng hiệu quả sau các giờ học tập và lập trình căng thẳng."
+            >
+              Using casual gaming sessions as a fun, stress-free way to unwind
+              and recharge after long hours of schoolwork and coding.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3
+              data-en="⚙️ Redstone & Engineering"
+              data-vi="⚙️ Redstone & Kỹ Thuật"
+            >
+              ⚙️ Redstone & Engineering
+            </h3>
+            <p
+              data-en="Designing technical builds, automated farms, and logic mechanisms inside Minecraft."
+              data-vi="Thiết kế các cỗ máy kỹ thuật, nông trại tự động và cơ chế logic trong Minecraft."
+            >
+              Designing technical builds, automated farms, and logic mechanisms
+              inside Minecraft.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Future Wishlist"
+          data-vi="Danh Sách Mong Muốn"
+        >
+          Future Wishlist
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="🖥️ Hardware Upgrades" data-vi="🖥️ Nâng Cấp Thiết Bị">
+              🖥️ Hardware Upgrades
+            </h3>
+            <p
+              data-en="Aiming to set up a dedicated setup to run games smoothly at high framerates."
+              data-vi="Hướng tới việc sở hữu góc máy tối ưu để chiến mượt mà các tựa game ở tốc độ khung hình cao."
+            >
+              Aiming to set up a dedicated setup to run games smoothly at high
+              framerates.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3
+              data-en="🏆 Rank Climbing & Competitive"
+              data-vi="🏆 Leo Rank & Thi Đấu Cạnh Tranh"
+            >
+              🏆 Rank Climbing & Competitive
+            </h3>
+            <p
+              data-en="Sharpening tactical depth and calculation in Chess alongside mechanics, movement, and reflexes in Minecraft PvP."
+              data-vi="Rèn luyện tư duy chiến thuật, tính toán trong Cờ Vua cùng kỹ năng di chuyển và phản xạ trong Minecraft PvP."
+            >
+              Sharpening tactical depth and calculation in Chess alongside
+              mechanics, movement, and reflexes in Minecraft PvP.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const langBtn = document.getElementById("lang-btn");
+      let currentLang = localStorage.getItem("preferred_lang") || "en";
+
+      function updateLanguage(lang) {
+        if (!langBtn) return;
+        langBtn.textContent = lang === "en" ? "VN" : "EN";
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+      }
+
+      updateLanguage(currentLang);
+
+      if (langBtn) {
+        langBtn.addEventListener("click", () => {
+          currentLang = currentLang === "en" ? "vi" : "en";
+          localStorage.setItem("preferred_lang", currentLang);
+          updateLanguage(currentLang);
+        });
+      }
+
+      const themeBtn = document.getElementById("theme-btn");
+      let currentTheme = localStorage.getItem("preferred_theme") || "dark";
+
+      function updateTheme(theme) {
+        if (theme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+          if (themeBtn) themeBtn.textContent = "☀️";
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+          if (themeBtn) themeBtn.textContent = "🌙";
+        }
+      }
+
+      updateTheme(currentTheme);
+
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          currentTheme = currentTheme === "dark" ? "light" : "dark";
+          localStorage.setItem("preferred_theme", currentTheme);
+          updateTheme(currentTheme);
+        });
+      }
+    </script>
+  </body>
+</html>

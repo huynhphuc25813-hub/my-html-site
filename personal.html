@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal - Itz_Sparven25</title>
+    <meta name="description" content="Personal profile and details." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+        });
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      });
+    </script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Itz_Sparven25</a>
+      <ul class="nav-links">
+        <li>
+          <a
+            href="personal.html"
+            class="active"
+            data-en="Personal"
+            data-vi="Cá Nhân"
+            >Personal</a
+          >
+        </li>
+        <li>
+          <a href="achievements.html" data-en="Achievements" data-vi="Thành Tựu"
+            >Achievements</a
+          >
+        </li>
+        <li>
+          <a href="games.html" data-en="Games" data-vi="Trò Chơi">Games</a>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-btn" class="btn-nav-icon" title="Toggle Theme">
+          🌙
+        </button>
+        <button id="lang-btn" class="btn-nav-icon">VN</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <h1 data-en="About Me" data-vi="Về Tôi">About Me</h1>
+      <p
+        class="subtitle"
+        data-en="A quick look into who I am, where I'm from, and what I do."
+        data-vi="Cái nhìn nhanh về việc tôi là ai, tôi đến từ đâu và tôi làm gì."
+      >
+        A quick look into who I am, where I'm from, and what I do.
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Profile Info"
+          data-vi="Thông Tin Cá Nhân"
+        >
+          Profile Info
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="🏷️ Name & Handle" data-vi="🏷️ Tên & Tên Dùng">
+              🏷️ Name & Handle
+            </h3>
+            <p
+              data-en="Real name is Phúc. Gamertag is Itz_Sparven25."
+              data-vi="Tên thật là Phúc. Tên trong game là Itz_Sparven25."
+            >
+              Real name is Phúc. Gamertag is Itz_Sparven25.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="📍 Location" data-vi="📍 Vị Trí">📍 Location</h3>
+            <p data-en="Based in Vietnam 🇻🇳" data-vi="Sống tại Việt Nam 🇻🇳">
+              Based in Vietnam 🇻🇳
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="🎂 Age & Birthday" data-vi="🎂 Tuổi & Sinh Nhật">
+              🎂 Age & Birthday
+            </h3>
+            <p
+              data-en="I'm 13 years old. Birthday is on 25th of August."
+              data-vi="Tôi 13 tuổi. Sinh nhật vào ngày 25 tháng 8."
+            >
+              I'm 13 years old. Birthday is on 25th of August.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="💬 Languages" data-vi="💬 Ngôn Ngữ">💬 Languages</h3>
+            <p
+              data-en="Vietnamese (Native) & English."
+              data-vi="Tiếng Việt (Tiếng mẹ đẻ) & Tiếng Anh."
+            >
+              Vietnamese (Native) & English.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="💻 What I Do" data-vi="💻 Việc Tôi Làm">
+              💻 What I Do
+            </h3>
+            <p
+              data-en="A secondary student, playing chess, and learning programming."
+              data-vi="Học sinh cấp 2, chơi cờ vua, và học lập trình."
+            >
+              A secondary student, playing chess, and learning programming.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="🔥 Activity" data-vi="🔥 Hoạt Động">🔥 Activity</h3>
+            <p
+              data-en="Study C++ programming, IELTS, and learn as many skills as possible."
+              data-vi="Học lập trình C++, luyện thi IELTS và trau dồi càng nhiều kỹ năng càng tốt."
+            >
+              Study C++ programming, IELTS, and learn as many skills as
+              possible.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Current Focus"
+          data-vi="Trọng Tâm Hiện Tại"
+        >
+          Current Focus
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="📚 School studying" data-vi="📚 Việc học ở trường">
+              📚 School studying
+            </h3>
+            <p
+              data-en="Focusing on schoolwork now to free up time for coding practice and gifted high school entrance exam prep later."
+              data-vi="Tập trung vào việc học ở trường ngay từ bây giờ để dành thời gian cho việc luyện lập trình và ôn thi vào trường trung học phổ thông chuyên sau này."
+            >
+              Focusing on schoolwork now to free up time for coding practice and
+              gifted high school entrance exam prep later.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 data-en="⚡ C++ & Algorithms" data-vi="⚡ C++ & Thuật Toán">
+              ⚡ C++ & Algorithms
+            </h3>
+            <p
+              data-en="Practicing problem-solving and basic algorithms to build a strong coding foundation."
+              data-vi="Luyện tập giải quyết vấn đề và thuật toán cơ bản để tạo nền tảng lập trình vững chắc."
+            >
+              Practicing problem-solving and basic algorithms to build a strong
+              coding foundation.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const langBtn = document.getElementById("lang-btn");
+      let currentLang = localStorage.getItem("preferred_lang") || "en";
+
+      function updateLanguage(lang) {
+        if (!langBtn) return;
+        langBtn.textContent = lang === "en" ? "VN" : "EN";
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+      }
+
+      updateLanguage(currentLang);
+
+      if (langBtn) {
+        langBtn.addEventListener("click", () => {
+          currentLang = currentLang === "en" ? "vi" : "en";
+          localStorage.setItem("preferred_lang", currentLang);
+          updateLanguage(currentLang);
+        });
+      }
+
+      const themeBtn = document.getElementById("theme-btn");
+      let currentTheme = localStorage.getItem("preferred_theme") || "dark";
+
+      function updateTheme(theme) {
+        if (theme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+          if (themeBtn) themeBtn.textContent = "☀️";
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+          if (themeBtn) themeBtn.textContent = "🌙";
+        }
+      }
+
+      updateTheme(currentTheme);
+
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          currentTheme = currentTheme === "dark" ? "light" : "dark";
+          localStorage.setItem("preferred_theme", currentTheme);
+          updateTheme(currentTheme);
+        });
+      }
+    </script>
+  </body>
+</html>
