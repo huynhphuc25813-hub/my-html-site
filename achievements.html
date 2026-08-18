@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Achievements - Itz_Sparven25</title>
+    <meta
+      name="description"
+      content="Milestones, achievements, and academic progress."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+        });
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      });
+    </script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Itz_Sparven25</a>
+      <ul class="nav-links">
+        <li>
+          <a href="personal.html" data-en="Personal" data-vi="Cá Nhân"
+            >Personal</a
+          >
+        </li>
+        <li>
+          <a
+            href="achievements.html"
+            class="active"
+            data-en="Achievements"
+            data-vi="Thành Tựu"
+            >Achievements</a
+          >
+        </li>
+        <li>
+          <a href="games.html" data-en="Games" data-vi="Trò Chơi">Games</a>
+        </li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-btn" class="btn-nav-icon" title="Toggle Theme">
+          🌙
+        </button>
+        <button id="lang-btn" class="btn-nav-icon">VN</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <h1 data-en="Achievements & Milestones" data-vi="Thành Tựu & Cột Mốc">
+        Achievements & Milestones
+      </h1>
+      <p
+        class="subtitle"
+        data-en="A showcase of learning milestones, personal goals, and competitive progress."
+        data-vi="Trưng bày các cột mốc học tập, mục tiêu cá nhân và sự tiến bộ."
+      >
+        A showcase of learning milestones, personal goals, and competitive
+        progress.
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Academic & Learning"
+          data-vi="Học Tập & Tri Thức"
+        >
+          Academic & Learning
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3
+              data-en="🎓 School Acceleration"
+              data-vi="🎓 Học Vượt Chương Trình"
+            >
+              🎓 School Acceleration
+            </h3>
+            <p
+              data-en="Studying coursework one semester ahead to master key concepts early and allocate focus for advanced exams."
+              data-vi="Học trước chương trình một học kỳ để nắm vững kiến thức sớm và dành thời gian cho các kỳ thi nâng cao."
+            >
+              Studying coursework one semester ahead to master key concepts
+              early and allocate focus for advanced exams.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3
+              data-en="🌐 IELTS Target (7.5+)"
+              data-vi="🌐 Mục Tiêu IELTS (7.5+)"
+            >
+              🌐 IELTS Target (7.5+)
+            </h3>
+            <p
+              data-en="Consistently building vocabulary, grammar, and listening skills to reach an elite IELTS score."
+              data-vi="Liên tục trau dồi từ vựng, ngữ pháp và kỹ năng nghe để đạt điểm IELTS xuất sắc."
+            >
+              Consistently building vocabulary, grammar, and listening skills to
+              reach an elite IELTS score.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2
+          class="section-title"
+          data-en="Coding & Strategy"
+          data-vi="Lập Trình & Chiến Thuật"
+        >
+          Coding & Strategy
+        </h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="⚡ C++ Fundamentals" data-vi="⚡ Nền Tảng C++">
+              ⚡ C++ Fundamentals
+            </h3>
+            <p
+              data-en="Mastering core C++ logic, data structures, and algorithmic thinking for competitive programming."
+              data-vi="Nắm vững logic C++ cốt lõi, cấu trúc dữ liệu và tư duy thuật toán cho lập trình thi đấu."
+            >
+              Mastering core C++ logic, data structures, and algorithmic
+              thinking for competitive programming.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3
+              data-en="♟️ Strategic Chess Growth"
+              data-vi="♟️ Phát Triển Tư Duy Cờ Vua"
+            >
+              ♟️ Strategic Chess Growth
+            </h3>
+            <p
+              data-en="Developing tactical intuition and endgame technique through competitive online matches."
+              data-vi="Phát triển bản năng chiến thuật và kỹ thuật tàn cuộc qua các trận đấu trực tuyến."
+            >
+              Developing tactical intuition and endgame technique through
+              competitive online matches.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const langBtn = document.getElementById("lang-btn");
+      let currentLang = localStorage.getItem("preferred_lang") || "en";
+
+      function updateLanguage(lang) {
+        if (!langBtn) return;
+        langBtn.textContent = lang === "en" ? "VN" : "EN";
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+      }
+
+      updateLanguage(currentLang);
+
+      if (langBtn) {
+        langBtn.addEventListener("click", () => {
+          currentLang = currentLang === "en" ? "vi" : "en";
+          localStorage.setItem("preferred_lang", currentLang);
+          updateLanguage(currentLang);
+        });
+      }
+
+      const themeBtn = document.getElementById("theme-btn");
+      let currentTheme = localStorage.getItem("preferred_theme") || "dark";
+
+      function updateTheme(theme) {
+        if (theme === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+          if (themeBtn) themeBtn.textContent = "☀️";
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+          if (themeBtn) themeBtn.textContent = "🌙";
+        }
+      }
+
+      updateTheme(currentTheme);
+
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          currentTheme = currentTheme === "dark" ? "light" : "dark";
+          localStorage.setItem("preferred_theme", currentTheme);
+          updateTheme(currentTheme);
+        });
+      }
+    </script>
+  </body>
+</html>
